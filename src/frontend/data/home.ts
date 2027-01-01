@@ -16,11 +16,11 @@ export type Home = {
 export const home: Record<Lang, Home> = {
 	en: {
 		description:
-			'52 optional extras and 40 plugin overrides for LazyVim — themes, motions, git workflow, Russian keyboard layout. Every extra is enabled piece by piece.',
+			'54 optional extras and 40 plugin overrides for LazyVim — themes, motions, git workflow, Russian keyboard layout. Every extra is enabled piece by piece.',
 		name: 'lazyvimx',
 		text: 'An enhancement layer for LazyVim',
 		tagline:
-			'52 optional extras and 40 plugin overrides. LazyVim stays untouched — everything else is enabled piece by piece.',
+			'54 optional extras and 40 plugin overrides. LazyVim stays untouched — everything else is enabled piece by piece.',
 		actions: [
 			{ text: '🚀 Get Started', link: '/getting-started', brand: true },
 			{ text: '🎬 Browse Extras', link: '/extras' },
@@ -61,17 +61,17 @@ export const home: Record<Lang, Home> = {
 				icon: '🧹',
 				title: 'Quality of life',
 				details:
-					'Buffer groups and auto-cleanup, safe editing over sshfs, per-project configs, chezmoi sync, VSCode mode.',
+					'Buffer groups and auto-cleanup, safe editing over sshfs, per-project configs, chezmoi sync, template highlighting and editing .age files, VSCode mode.',
 			},
 		],
 	},
 	ru: {
 		description:
-			'52 опциональные экстры и 40 оверрайдов плагинов для LazyVim — темы, движения, работа с git, русская раскладка. Каждая экстра включается отдельно.',
+			'54 опциональные экстры и 40 оверрайдов плагинов для LazyVim — темы, движения, работа с git, русская раскладка. Каждая экстра включается отдельно.',
 		name: 'lazyvimx',
 		text: 'Слой улучшений для LazyVim',
 		tagline:
-			'52 опциональные экстры и 40 оверрайдов плагинов. LazyVim остаётся как есть — остальное включается по кусочкам.',
+			'54 опциональные экстры и 40 оверрайдов плагинов. LazyVim остаётся как есть — остальное включается по кусочкам.',
 		actions: [
 			{ text: '🚀 Быстрый старт', link: '/ru/getting-started', brand: true },
 			{ text: '🎬 Смотреть экстры', link: '/ru/extras' },
@@ -113,7 +113,7 @@ export const home: Record<Lang, Home> = {
 				icon: '🧹',
 				title: 'Удобства',
 				details:
-					'Группы буферов и автоочистка, безопасная работа с sshfs, локальные конфиги проектов, синк в chezmoi, режим VSCode.',
+					'Группы буферов и автоочистка, безопасная работа с sshfs, локальные конфиги проектов, синхронизация с chezmoi, подсветка шаблонов и редактирование файлов .age, режим VSCode.',
 			},
 		],
 	},

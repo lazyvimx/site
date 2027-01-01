@@ -3,7 +3,7 @@ import type { Lang } from '#frontend/lib/i18n.ts'
 /** Подписи интерфейса на обоих языках, тексты документации сюда не входят. */
 export const ui = {
 	en: {
-		description: 'An enhancement layer on top of LazyVim: 52 optional extras and 40 plugin overrides',
+		description: 'An enhancement layer on top of LazyVim: 54 optional extras and 40 plugin overrides',
 		locale: 'en_US',
 		search: 'Search',
 		searchPlaceholder: 'Search docs',
@@ -32,7 +32,7 @@ export const ui = {
 		suggest: 'Maybe you meant',
 	},
 	ru: {
-		description: 'Слой улучшений поверх LazyVim: 52 опциональные экстры и 40 оверрайдов плагинов',
+		description: 'Слой улучшений поверх LazyVim: 54 опциональные экстры и 40 оверрайдов плагинов',
 		locale: 'ru_RU',
 		search: 'Поиск',
 		searchPlaceholder: 'Поиск по документации',
