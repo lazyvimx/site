@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.0](https://github.com/lazyvimx/site/compare/v1.9.1...v1.10.0) (2027-01-01)
+
+
+### Features
+
+* **deploy:** publish Lazyvimx Site from GitHub Actions ([#41](https://github.com/lazyvimx/site/issues/41)) ([4aa5efd](https://github.com/lazyvimx/site/commit/4aa5efd1f30e978e7cbd6151500315d1d630fda0))
+* **home:** highlight the chezmoi extra ([a7c998c](https://github.com/lazyvimx/site/commit/a7c998c72aa7b89d2c2c9aec9d22fa4e7ddd0cf6))
+
 ## [1.9.1](https://github.com/lazyvimx/site/compare/v1.9.0...v1.9.1) (2026-10-28)
 
 
